@@ -1,0 +1,14 @@
+C:\Users\exein\OneDrive\Desktop\icodraw\source\obj\Release\net10.0-windows\icodraw.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\exein\OneDrive\Desktop\icodraw\source\obj\Release\net10.0-windows\icodraw.AssemblyInfoInputs.cache
+C:\Users\exein\OneDrive\Desktop\icodraw\source\obj\Release\net10.0-windows\icodraw.AssemblyInfo.cs
+C:\Users\exein\OneDrive\Desktop\icodraw\source\obj\Release\net10.0-windows\icodraw.csproj.CoreCompileInputs.cache
+C:\Users\exein\OneDrive\Desktop\icodraw\icodraw.exe
+C:\Users\exein\OneDrive\Desktop\icodraw\source\obj\Release\net10.0-windows\icodraw.dll
+C:\Users\exein\OneDrive\Desktop\icodraw\source\obj\Release\net10.0-windows\refint\icodraw.dll
+C:\Users\exein\OneDrive\Desktop\icodraw\source\obj\Release\net10.0-windows\icodraw.pdb
+C:\Users\exein\OneDrive\Desktop\icodraw\icodraw.deps.json
+C:\Users\exein\OneDrive\Desktop\icodraw\source\obj\Release\net10.0-windows\icodraw.genruntimeconfig.cache
+C:\Users\exein\OneDrive\Desktop\icodraw\icodraw.runtimeconfig.json
+C:\Users\exein\OneDrive\Desktop\icodraw\icodraw.dll
+C:\Users\exein\OneDrive\Desktop\icodraw\source\obj\Release\net10.0-windows\ref\icodraw.dll
+C:\Users\exein\OneDrive\Desktop\icodraw\icodraw.pdb
