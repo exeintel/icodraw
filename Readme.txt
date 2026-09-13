@@ -63,3 +63,6 @@ Project Structure
     Program.cs         - Entry point with console menu
     PixelEditorForm.cs - Pixel grid editor form
     PaintForm.cs       - Freehand drawing form
+
+
+All write Ai DeepSeek V4 . 
